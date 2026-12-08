@@ -1,0 +1,7 @@
+STAGE,ROWS_RETAINED,ROWS_EXCLUDED
+Raw applications,6107358,0
+Selected employers,224997,5882361
+Target cities,178515,46482
+Certified valid,160993,17522
+After exact duplicate removal,160873,120
+After high wage exclusion,160840,33
