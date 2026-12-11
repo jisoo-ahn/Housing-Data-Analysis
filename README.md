@@ -148,7 +148,7 @@ The repository contains the intermediate CSV files, so readers can start with th
 | 1 | [Wage sensitivity analysis](Code/2.wage_Sensitivity_Analysis.ipynb) | Monthly wage inputs → `annual_wage.csv` |
 | 2 | [Housing sensitivity analysis](Code/3.housing_Sensitivity_Analysis.ipynb) | Monthly housing inputs → `annual_housing.csv` |
 | 3 | [Annual EDA](Code/4.EDA_w_yearly_data.ipynb) | Annual wage and housing files → `merged.csv` |
-| 4 | [Annual modeling](Code/5.Modling.ipynb) | `merged.csv` → OLS diagnostics, forecasting, `backtest_predictions.csv` |
+| 4 | [Annual modeling](Code/5.Modeling.ipynb) | `merged.csv` → OLS diagnostics, forecasting, `backtest_predictions.csv` |
 
 To rebuild wage inputs from the original disclosure records, consult the [updated wage cleaning workflow](Code/Updated%20Cleaning%20Process%282%29.ipynb), [target-city selection notebook](Code/Target_City_Finder.ipynb), and [data quality checks](Code/Data_Quality_Check.ipynb).
 
