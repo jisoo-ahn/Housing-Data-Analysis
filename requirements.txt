@@ -8,7 +8,16 @@ seaborn
 
 # Statistics & Machine Learning
 scipy
+statsmodels
 scikit-learn
+
+# Time Series Forecasting
+mlforecast
+utilsforecast
+
+# Excel Data Processing
+openpyxl
+xlrd
 
 # Jupyter & Development
 jupyter
