@@ -19,16 +19,14 @@ The repository uses capitalized `Code/` and `Data/` directories.
 
 | File or directory | Description |
 |---|---|
-| [Code/Target_City_Finder.ipynb](Code/Target_City_Finder.ipynb) | Selects target cities for the analysis. |
 | [Code/Updated Cleaning Process(2).ipynb](Code/Updated%20Cleaning%20Process%282%29.ipynb) | Updated wage preparation, deduplication, coverage analysis, and cleaning audits. |
-| [Code/Data_Quality_Check.ipynb](Code/Data_Quality_Check.ipynb) | Data quality checks. |
 | [Code/2.wage_Sensitivity_Analysis.ipynb](Code/2.wage_Sensitivity_Analysis.ipynb) | Wage coverage sensitivity and annual wage construction. |
 | [Code/3.housing_Sensitivity_Analysis.ipynb](Code/3.housing_Sensitivity_Analysis.ipynb) | Housing aggregation sensitivity and annual housing construction. |
 | [Code/4.EDA_w_yearly_data.ipynb](Code/4.EDA_w_yearly_data.ipynb) | Annual data merging, growth calculations, and correlation analysis. |
 | [Code/5.Modeling.ipynb](Code/5.Modeling.ipynb) | OLS, influence diagnostics, residual analysis, and forecasting. |
 | [Code/Cleaned Wage Dataset.ipynb](Code/Cleaned%20Wage%20Dataset.ipynb) and [Code/Cleaned Wage Dataset 2.ipynb](Code/Cleaned%20Wage%20Dataset%202.ipynb) | Earlier wage preparation notebooks retained for reference. |
 | [Code/EDA.ipynb](Code/EDA.ipynb) | Earlier exploratory analysis retained for reference. |
-| [Code/target_city_list.csv](Code/target_city_list.csv) | Target-city lookup table. |
+| [Data/incode_data/target_city_list.csv](Data/incode_data/target_city_list.csv) | Target-city lookup table. |
 | [Data/wage data/](Data/wage%20data/) | Employer wage extracts, monthly summaries, raw-data sample, and audit files. |
 | [Data/housing data/](Data/housing%20data/) | City-level Zillow housing-value data. |
 | [Data/incode_data/](Data/incode_data/) | Intermediate annual datasets, merged panel, city lookup, and backtest predictions. |
@@ -150,7 +148,7 @@ The repository contains the intermediate CSV files, so readers can start with th
 | 3 | [Annual EDA](Code/4.EDA_w_yearly_data.ipynb) | Annual wage and housing files → `merged.csv` |
 | 4 | [Annual modeling](Code/5.Modeling.ipynb) | `merged.csv` → OLS diagnostics, forecasting, `backtest_predictions.csv` |
 
-To rebuild wage inputs from the original disclosure records, consult the [updated wage cleaning workflow](Code/Updated%20Cleaning%20Process%282%29.ipynb), [target-city selection notebook](Code/Target_City_Finder.ipynb), and [data quality checks](Code/Data_Quality_Check.ipynb).
+To rebuild the wage inputs, run the [wage cleaning notebook](Code/Updated%20Cleaning%20Process%282%29.ipynb) with the original OFLC disclosure files and the [target-city lookup table](Data/incode_data/target_city_list.csv). Set the notebook’s input paths to those files before running it.
 
 ### 3. Configure data paths
 
