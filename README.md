@@ -25,7 +25,7 @@ The repository uses capitalized `Code/` and `Data/` directories.
 | [Code/2.wage_Sensitivity_Analysis.ipynb](Code/2.wage_Sensitivity_Analysis.ipynb) | Wage coverage sensitivity and annual wage construction. |
 | [Code/3.housing_Sensitivity_Analysis.ipynb](Code/3.housing_Sensitivity_Analysis.ipynb) | Housing aggregation sensitivity and annual housing construction. |
 | [Code/4.EDA_w_yearly_data.ipynb](Code/4.EDA_w_yearly_data.ipynb) | Annual data merging, growth calculations, and correlation analysis. |
-| [Code/5.Modling.ipynb](Code/5.Modling.ipynb) | OLS, influence diagnostics, residual analysis, and forecasting. |
+| [Code/5.Modeling.ipynb](Code/5.Modeling.ipynb) | OLS, influence diagnostics, residual analysis, and forecasting. |
 | [Code/Cleaned Wage Dataset.ipynb](Code/Cleaned%20Wage%20Dataset.ipynb) and [Code/Cleaned Wage Dataset 2.ipynb](Code/Cleaned%20Wage%20Dataset%202.ipynb) | Earlier wage preparation notebooks retained for reference. |
 | [Code/EDA.ipynb](Code/EDA.ipynb) | Earlier exploratory analysis retained for reference. |
 | [Code/target_city_list.csv](Code/target_city_list.csv) | Target-city lookup table. |
