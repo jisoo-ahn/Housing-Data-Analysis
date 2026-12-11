@@ -1,0 +1,16 @@
+# Core
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Statistics & Machine Learning
+scipy
+scikit-learn
+
+# Jupyter & Development
+jupyter
+notebook
+ipython
