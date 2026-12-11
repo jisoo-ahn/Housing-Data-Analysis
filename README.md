@@ -40,9 +40,10 @@ The repository uses capitalized `Code/` and `Data/` directories.
 ### Original sources
 
 - [U.S. Department of Labor OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance): employer-reported wage and application disclosure records.
+  - [Download the raw wage data (ZIP)](https://drive.google.com/file/d/18adgYJw92IpoVGhxdxK_S2nE3VKDCqWP/view?usp=sharing). The archive contains the 17 original OFLC disclosure files used in this analysis (FY2009–FY2025).
 - [Zillow Research housing data](https://www.zillow.com/research/data/): city-level Zillow Home Value Index.
 
-The repository includes processed wage extracts for 2009–2025, monthly summaries, audit files, and housing data. The raw wage folder contains a FY2009 spreadsheet; obtain any additional original disclosure files required for the full cleaning workflow from OFLC. Consult the original providers’ usage and redistribution terms before redistributing third-party data.
+The repository includes processed wage extracts for 2009–2025, monthly summaries, audit files, and housing data. The raw wage folder contains the FY2009 spreadsheet. The ZIP archive linked above contains the full set used for wage cleaning. Consult the original providers’ usage and redistribution terms before redistributing third-party data.
 
 ### Included analysis-ready files
 
